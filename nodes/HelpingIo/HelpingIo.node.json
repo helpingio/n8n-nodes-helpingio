@@ -1,0 +1,27 @@
+{
+	"node": "n8n-nodes-helpingio.helpingIo",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": [
+		"AI",
+		"Development"
+	],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://docs.helping.io/getting-started/authentication/"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://docs.helping.io/gateway/create-a-response/"
+			}
+		]
+	},
+	"subcategories": {
+		"AI": [
+			"Root Nodes",
+			"Miscellaneous"
+		]
+	}
+}

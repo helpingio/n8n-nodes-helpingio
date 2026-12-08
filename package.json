@@ -1,0 +1,55 @@
+{
+  "name": "n8n-nodes-helpingio",
+  "version": "0.1.0",
+  "description": "n8n node for helping.io: stored conversations and memory on the Open Responses API",
+  "license": "MIT",
+  "homepage": "https://docs.helping.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/helpingio/n8n-nodes-helpingio.git"
+  },
+  "keywords": [
+    "n8n-community-node-package",
+    "helping.io",
+    "open responses",
+    "llm",
+    "memory"
+  ],
+  "author": {
+    "name": "helping.io",
+    "email": "support@helping.io"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/HelpingIoApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/HelpingIo/HelpingIo.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "1.4.3",
+    "eslint": "9.32.0",
+    "n8n-workflow": "^3.4.2",
+    "prettier": "3.6.2",
+    "release-it": "21.1.0",
+    "typescript": "5.9.2"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
